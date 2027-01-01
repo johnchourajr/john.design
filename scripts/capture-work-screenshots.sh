@@ -17,6 +17,8 @@ SESSION="work-shots"
 # give one frame from the top of each.
 SITES=(
   "bueno-fund https://bueno.fund/"
+  "donde-coffee https://donde.coffee/ https://donde.coffee/cities/long-beach-ca https://donde.coffee/brew"
+  "pursuit https://joinpursuit.co/ https://joinpursuit.co/challenges https://joinpursuit.co/chapters https://joinpursuit.co/shop"
   "processcreative https://processcreative.co/"
   "goodheart-bread https://goodheartbread.com/"
   "muybuen-cursor https://cursor.muybuen.dev/"

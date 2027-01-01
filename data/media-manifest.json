@@ -1528,5 +1528,50 @@
     "width": 4687,
     "height": 1553,
     "bytes": 312788
+  },
+  "/work-images/donde-coffee/donde-coffee-desktop-1.jpg": {
+    "width": 2880,
+    "height": 1800,
+    "bytes": 867932
+  },
+  "/work-images/donde-coffee/donde-coffee-desktop-2.jpg": {
+    "width": 2880,
+    "height": 1800,
+    "bytes": 774239
+  },
+  "/work-images/donde-coffee/donde-coffee-desktop-3.jpg": {
+    "width": 2880,
+    "height": 1800,
+    "bytes": 795175
+  },
+  "/work-images/donde-coffee/donde-coffee-mobile-1.jpg": {
+    "width": 780,
+    "height": 1688,
+    "bytes": 239542
+  },
+  "/work-images/pursuit/pursuit-desktop-1.jpg": {
+    "width": 2880,
+    "height": 1800,
+    "bytes": 709478
+  },
+  "/work-images/pursuit/pursuit-desktop-2.jpg": {
+    "width": 2880,
+    "height": 1800,
+    "bytes": 1052032
+  },
+  "/work-images/pursuit/pursuit-desktop-3.jpg": {
+    "width": 2880,
+    "height": 1800,
+    "bytes": 1257417
+  },
+  "/work-images/pursuit/pursuit-desktop-4.jpg": {
+    "width": 2880,
+    "height": 1800,
+    "bytes": 461555
+  },
+  "/work-images/pursuit/pursuit-mobile-1.jpg": {
+    "width": 780,
+    "height": 1688,
+    "bytes": 205136
   }
 }

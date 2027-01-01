@@ -278,6 +278,49 @@ const daylightData: PageItem[] = [
 
 const moonlightData: PageItem[] = [
   {
+    slug: 'donde-coffee',
+    title: 'donde.coffee',
+    date: '2026-12-20',
+    tags: ['Design', 'Dev'],
+    externalHref: 'https://donde.coffee/',
+    overview:
+      "A guide to coffee shops worth the trip, across the United States, Mexico and Canada. I've been making coffee directories since 2016, and this one grew out of muybuen.coffee. I design and build it, and it's free, made by Bueno.",
+    deliverables: [
+      'Product design and build',
+      'Map drawn in type',
+      'Shop, city and roaster pages',
+      'Brew timers',
+    ],
+    media: [
+      'donde-coffee-desktop-1.jpg',
+      'donde-coffee-mobile-1.jpg',
+      'donde-coffee-desktop-2.jpg',
+      'donde-coffee-desktop-3.jpg',
+    ],
+  },
+  {
+    slug: 'pursuit',
+    title: 'joinpursuit.co',
+    date: '2026-12-15',
+    tags: ['Design', 'Dev'],
+    externalHref: 'https://joinpursuit.co/',
+    overview:
+      "PURSUIT is a nonprofit men's fitness program and community. Chapters meet before sunrise to train together, and it's free to join. I redesigned and rebuilt their website, pro bono.",
+    deliverables: [
+      'Website design and build',
+      'Challenge pages',
+      'Chapter finder',
+      'Shop, cart and checkout',
+    ],
+    media: [
+      'pursuit-desktop-1.jpg',
+      'pursuit-mobile-1.jpg',
+      'pursuit-desktop-2.jpg',
+      'pursuit-desktop-3.jpg',
+      'pursuit-desktop-4.jpg',
+    ],
+  },
+  {
     slug: 'bueno-fund',
     title: 'bueno.fund',
     date: '2026-10-1',
