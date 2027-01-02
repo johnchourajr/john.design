@@ -284,7 +284,7 @@ const moonlightData: PageItem[] = [
     tags: ['Design', 'Dev'],
     externalHref: 'https://donde.coffee/',
     overview:
-      "A guide to coffee shops worth the trip, across the United States, Mexico and Canada. I've been making coffee directories since 2016, and this one grew out of muybuen.coffee. I design and build it, and it's free, made by Bueno.",
+      "A guide to coffee shops worth the trip, across the United States, Mexico and Canada. It's a free Bueno project, and the latest version of an idea I've been working on since 2016, most recently as muybuen.coffee. I do the design and the code.",
     deliverables: [
       'Product design and build',
       'Map drawn in type',
@@ -292,6 +292,7 @@ const moonlightData: PageItem[] = [
       'Brew timers',
     ],
     media: [
+      'donde-coffee-reel-1.mp4',
       'donde-coffee-desktop-1.jpg',
       'donde-coffee-mobile-1.jpg',
       'donde-coffee-desktop-2.jpg',
@@ -305,7 +306,7 @@ const moonlightData: PageItem[] = [
     tags: ['Design', 'Dev'],
     externalHref: 'https://joinpursuit.co/',
     overview:
-      "PURSUIT is a nonprofit men's fitness program and community. Chapters meet before sunrise to train together, and it's free to join. I redesigned and rebuilt their website, pro bono.",
+      "PURSUIT is a nonprofit men's fitness program and community. Chapters meet before sunrise to train together, and it's free to join. I redesigned and rebuilt their website.",
     deliverables: [
       'Website design and build',
       'Challenge pages',
@@ -313,6 +314,7 @@ const moonlightData: PageItem[] = [
       'Shop, cart and checkout',
     ],
     media: [
+      'pursuit-reel-1.mp4',
       'pursuit-desktop-1.jpg',
       'pursuit-mobile-1.jpg',
       'pursuit-desktop-2.jpg',
