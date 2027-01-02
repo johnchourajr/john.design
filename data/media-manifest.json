@@ -1549,6 +1549,24 @@
     "height": 1688,
     "bytes": 239542
   },
+  "/work-images/donde-coffee/donde-coffee-reel-1.mp4": {
+    "width": 1440,
+    "height": 900,
+    "bytes": 4435033
+  },
+  "/work-images/donde-coffee/donde-coffee-reel-1.webm": {
+    "bytes": 3177254
+  },
+  "/work-images/donde-coffee/posters/donde-coffee-reel-1.jpg": {
+    "width": 1440,
+    "height": 900,
+    "bytes": 176896
+  },
+  "/work-images/pursuit/posters/pursuit-reel-1.jpg": {
+    "width": 1440,
+    "height": 900,
+    "bytes": 79550
+  },
   "/work-images/pursuit/pursuit-desktop-1.jpg": {
     "width": 2880,
     "height": 1800,
@@ -1573,5 +1591,13 @@
     "width": 780,
     "height": 1688,
     "bytes": 205136
+  },
+  "/work-images/pursuit/pursuit-reel-1.mp4": {
+    "width": 1440,
+    "height": 900,
+    "bytes": 7378994
+  },
+  "/work-images/pursuit/pursuit-reel-1.webm": {
+    "bytes": 2597287
   }
 }
