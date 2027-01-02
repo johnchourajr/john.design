@@ -293,11 +293,9 @@ const moonlightData: PageItem[] = [
     ],
     media: [
       'donde-coffee-reel-1.mp4',
-      'donde-coffee-desktop-1.jpg',
       'donde-coffee-mobile-1.jpg',
-      'donde-coffee-desktop-2.jpg',
-      'donde-coffee-desktop-3.jpg',
     ],
+    hoverImage: 'posters/donde-coffee-reel-1.jpg',
   },
   {
     slug: 'pursuit',
@@ -315,12 +313,9 @@ const moonlightData: PageItem[] = [
     ],
     media: [
       'pursuit-reel-1.mp4',
-      'pursuit-desktop-1.jpg',
       'pursuit-mobile-1.jpg',
-      'pursuit-desktop-2.jpg',
-      'pursuit-desktop-3.jpg',
-      'pursuit-desktop-4.jpg',
     ],
+    hoverImage: 'posters/pursuit-reel-1.jpg',
   },
   {
     slug: 'bueno-fund',
