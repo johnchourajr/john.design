@@ -278,6 +278,46 @@ const daylightData: PageItem[] = [
 
 const moonlightData: PageItem[] = [
   {
+    slug: 'donde-coffee',
+    title: 'donde.coffee',
+    date: '2026-12-20',
+    tags: ['Design', 'Dev'],
+    externalHref: 'https://donde.coffee/',
+    overview:
+      "A guide to coffee shops worth the trip, across the United States, Mexico and Canada. It's a free Bueno project, and the latest version of an idea I've been working on since 2016, most recently as muybuen.coffee. I do the design and the code.",
+    deliverables: [
+      'Product design and build',
+      'Map drawn in type',
+      'Shop, city and roaster pages',
+      'Brew timers',
+    ],
+    media: [
+      'donde-coffee-reel-1.mp4',
+      'donde-coffee-mobile-1.jpg',
+    ],
+    hoverImage: 'posters/donde-coffee-reel-1.jpg',
+  },
+  {
+    slug: 'pursuit',
+    title: 'joinpursuit.co',
+    date: '2026-12-15',
+    tags: ['Design', 'Dev'],
+    externalHref: 'https://joinpursuit.co/',
+    overview:
+      "PURSUIT is a nonprofit men's fitness program and community. Chapters meet before sunrise to train together, and it's free to join. I redesigned and rebuilt their website.",
+    deliverables: [
+      'Website design and build',
+      'Challenge pages',
+      'Chapter finder',
+      'Shop, cart and checkout',
+    ],
+    media: [
+      'pursuit-reel-1.mp4',
+      'pursuit-mobile-1.jpg',
+    ],
+    hoverImage: 'posters/pursuit-reel-1.jpg',
+  },
+  {
     slug: 'bueno-fund',
     title: 'bueno.fund',
     date: '2026-10-1',
